@@ -20,9 +20,7 @@
 ### Disass phase_2 and there add a 
 
 
-
-
-
+[ Sheldon1 Reverse Engineering](https://github.com/Shashied/bigbangtheory/wiki/Bigbang)
 
 
           
