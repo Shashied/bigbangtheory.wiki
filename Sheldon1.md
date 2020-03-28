@@ -9,4 +9,6 @@
 
 # 1. Phase_1
   ### set a break at Phase_1 and execute instructions one by one(ni).
+ ### In Phase_1 a string is entered, checked whether it is equal to  0x80497c0, and if it is, the program exits.
+  ### printing it give the answer
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_1/phase_1Screenshot_2020-03-27_09-00-20.png)              
