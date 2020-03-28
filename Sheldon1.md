@@ -20,6 +20,8 @@
   ### printing 0x80497c0 give the answer.
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_1/phase_1Screenshot_2020-03-27_09-00-20.png)
 
+### Phase_1 Done
+![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_1/phase1Screenshot_2020-03-27_09-02-36.png)
 ***
 
 # Phase_2
@@ -41,15 +43,16 @@
 
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_2/ans/Screenshot_2020-03-27_12-36-35.png)
 
-The entered password for Phase_2 was 1 2 3 4 5 6 . However here eax value displays as 6 and we have entered 3.If the ni is executed it will call the <explode_bomb> function. This indicates 3 is not the answer and since eax value indicates 6 before the explosion it is the answer for the 3rd digit.
+###The entered password for Phase_2 was 1 2 3 4 5 6 . However here eax value displays as 6 and we have entered 3.If the ni is executed it will call the <explode_bomb> function. This indicates 3 is not the answer and since eax value indicates 6 before the explosion it is the answer for the 3rd digit.
 
-Continue this to find other numbers by re running the <phase_2> now with the passwords you found. That is 1 2 6 and other 3 numbers randomly as 4 5 6. Using i r at <+54> comparison each digit can be revealed. However the passphrase pattern can be identified after revealing one more.
+###Continue this to find other numbers by re running the <phase_2> now with the passwords you found. That is 1 2 6 and other 3 numbers randomly as 4 5 6. Using i r at <+54> comparison each digit can be revealed. However the passphrase pattern can be identified after revealing one more.
 
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_2/ans/Screenshot_2020-03-27_12-36-35.png)
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_2/ans/Screenshot_2020-03-27_12-46-08.png)
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_2/ans/Screenshot_2020-03-27_13-01-10.png)
 
-So the passphrase for phase_2 is **1 2 6 24 120 720**  
+###So the passphrase for phase_2 is **1 2 6 24 120 720**  
+
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_2/ans/Screenshot_2020-03-27_13-07-17.png)
 
 
