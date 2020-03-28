@@ -1,4 +1,8 @@
 # [Phase 1](#Phase_1)
+# [Phase 2](#Phase_2)
+
+
+***
 
 
 ### First just try to run sheldon1 with a random password. BOOM Exploded!!!!
@@ -18,7 +22,7 @@
 
 ***
 
-# 2. Phase_2
+# Phase_2
 ### set a break at phase_2 and run the sheldon1 with the  password obtained at phase_1
 ### Enter a random password for phase_2 case.(A six numbered password was used 1-6 since there is function called
 ### read-six-numbers)
