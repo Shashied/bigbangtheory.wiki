@@ -15,7 +15,7 @@
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_1/phase1_Screenshot_2020-03-27_08-59-13.png)
 
 # Phase_1
-  ### set a break at Phase_1 and execute instructions one by one(ni).
+  ### set a break at Phase_1 and execute instructions one by one using ni command.
  ### In Phase_1 a string is entered, checked whether it is equal to  0x80497c0, and if it is, the program exits.
   ### printing 0x80497c0 give the answer.
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_1/phase_1Screenshot_2020-03-27_09-00-20.png)
