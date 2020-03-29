@@ -90,6 +90,17 @@ other 3 numbers randomly as 4 5 6. Using i r at <+54> comparison each digit can 
 
 # Phase_4
 
+### Same as the previous ones, start off with a break at <phase_4>. Then disassing and using ni command to execute one by one.
+### Print the memory address at <+16> before the scanf call which will give up the input data type. Which is %d at this occasion. So the passphrase is an integer.
+
+![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_4/Screenshot_2020-03-28_03-32-06.png)
+
+### when 0 or 1 were used for the pass phrase it skipped the <func4>. When a number greater than 1 is entered it enters the
+<func4>.
+
+![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_4/skip%20for%201%20and%200.png) 
+ 
+
 
 
 
