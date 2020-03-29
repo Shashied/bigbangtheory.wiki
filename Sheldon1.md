@@ -95,10 +95,16 @@ other 3 numbers randomly as 4 5 6. Using i r at <+54> comparison each digit can 
 
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_4/Screenshot_2020-03-28_03-32-06.png)
 
-### when 0 or 1 were used for the pass phrase it skipped the <func4>. When a number greater than 1 is entered it enters the
-<func4>.
+### And since it is being compared to Hex 37 which is the decimal equivalent to 55 and here since 1 or 0 is not equal to 55 the bomb explodes.
 
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_4/skip%20for%201%20and%200.png) 
+
+### This means what ever we enter should move into func4 and it should be outputted as 55 for the bomb not to be exploded.
+
+### So what happens in func4 
+### when 0 or 1 were used for the pass phrase it moves to func4 and skips recursion. When a number greater than 1  it recurses.
+![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_4/Screenshot_2020-03-28_06-23-24.png)
+
  
 
 
