@@ -1,6 +1,7 @@
 # [Phase 1](#Phase_1)
 # [Phase 2](#Phase_2)
-
+# [Phase 3](#Phase_3)
+# [Phase 4](#Phase_4)
 ***
 
 
@@ -44,7 +45,9 @@
 
 ### The entered password for Phase_2 was 1 2 3 4 5 6 . However here eax value displays as 6 and we have entered 3.If the ni is executed it will call the <explode_bomb> function. This indicates 3 is not the answer and since eax value indicates 6 before the explosion it is the answer for the 3rd digit.
 
-### Continue this to find other numbers by re running the <phase_2> now with the passwords you found. That is 1 2 6 and other 3 numbers randomly as 4 5 6. Using i r at <+54> comparison each digit can be revealed. However the passphrase pattern can be identified after revealing one more.
+### Continue this to find other numbers by re running the <phase_2> now with the passwords you found. That is 1 2 6 and 
+***
+other 3 numbers randomly as 4 5 6. Using i r at <+54> comparison each digit can be revealed. However the passphrase pattern can be identified after revealing one more.
 
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_2/ans/Screenshot_2020-03-27_12-36-35.png)
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_2/ans/Screenshot_2020-03-27_12-46-08.png)
@@ -53,6 +56,47 @@
 ### So the passphrase for phase_2 is **1 2 6 24 120 720**  
 
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/Phase_2/ans/Screenshot_2020-03-27_13-07-17.png)
+
+
+***
+
+# Phase_3
+
+### Just like in the [Phase 2](#Phase_2) create a break point at phase_3, run the sheldon1 using the passwords obtain at phase 1 and phase 2. Then disass the phase_4.
+
+![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/phase_3/Screenshot_2020-03-27_14-14-29.png)
+
+###  gdb command x/s [memory-address] at scanf reveal the type of input its requesting
+
+![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/phase_3/Screenshot_2020-03-27_13-44-50.png)
+
+### So its an integer|a character|a String
+### So start the phase_4 with a random password that contain a number,a letter, a number again and use ni commands to run the program step by step. Used password here is 1 c 3. Since the bomb doesn't explode for 1. The first value is definitely 1. 
+### When the line execution goes on there is a comparison for HEX value of d6 is being compared with an integer and if it is not equal its going to explode. So the second %d value should be the decimal value of HEX d6 which is _214_ .
+
+
+![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/phase_3/Screenshot_2020-03-27_14-13-42.png)
+ 
+### At line <+247> the bl is being compared. At the moment of being compared, the value of bl is HEX 62 which is the ASCII Char equivalent to _b_ . So Char value is b.
+
+![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/phase_3/Screenshot_2020-03-27_14-17-13.png)
+
+### Phase_3 passphrase is 1 b 214
+
+![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/phase_3/Screenshot_2020-03-27_14-26-00.png)
+
+
+***
+
+# Phase_4
+
+
+
+
+
+
+
+
 
 
           
