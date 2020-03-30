@@ -1,7 +1,7 @@
  
 
 
-                                                          © Shashie Dilhara
+                                                © Shashie Dilhara
 
 
 
