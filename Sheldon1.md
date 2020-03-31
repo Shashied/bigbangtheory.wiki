@@ -66,11 +66,11 @@ other 3 numbers randomly as 4 5 6. Using i r at <+54> comparison each digit can 
 
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/phase_3/Screenshot_2020-03-27_14-14-29.png)
 
-###  gdb command x/s [memory-address] at scanf reveal the type of input its requesting
+###  gdb command x/s [memory-address] at +25 reveal the type of input its requesting
 
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/phase_3/Screenshot_2020-03-27_13-44-50.png)
 
-### So its an integer|a character|a String
+### So its an integer|a character|an integer
 ### So start the phase_4 with a random password that contain a number,a letter, a number again and use ni commands to run the program step by step. Used password here is 1 c 3. Since the bomb doesn't explode for 1. The first value is definitely 1. 
 ### When the line execution goes on there is a comparison for HEX value of d6 is being compared with an integer and if it is not equal its going to explode. So the second %d value should be the decimal value of HEX d6 which is _214_ .
 
