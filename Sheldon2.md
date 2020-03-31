@@ -11,6 +11,8 @@
 
 ### Then disass the main and sub functions called Yellow Green Blue Red can be seen
 
+***
+
 # Yellow
 ### Then disas the function Yellow. At the disass code it can be seen that several values has been compared all along the code.
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/sheldon2/Yellow/4.png)
@@ -23,5 +25,9 @@
 ### Now when the password is used the yellow option at the selection menu will display in gray color
 ![](https://github.com/Shashied/bigbangtheory/blob/master/bigbang_SS/sheldon2/Yellow/7.png)
 
+
+***
+
+# Green
 
  
